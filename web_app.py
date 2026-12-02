@@ -61,7 +61,7 @@ ERISIM_KODU = os.environ.get("KOU_ERISIM_KODU", "")
 ERISIM_CEREZI = "kou_erisim"
 ERISIM_SURESI = 12 * 3600
 
-app = FastAPI(title="KOÜ Mevzuat Asistanı")
+app = FastAPI(title="KOU Regulation Assistant")
 
 
 def erisim_anahtari() -> str:
@@ -230,5 +230,5 @@ def feedback(item: Feedback) -> dict[str, bool]:
 
 
 if __name__ == "__main__":
-    print(f"KOÜ Mevzuat Asistanı ({CHAT_MODEL}): http://{HOST}:{PORT}")
+    print(f"KOU Regulation Assistant ({CHAT_MODEL}): http://{HOST}:{PORT}")
     uvicorn.run(app, host=HOST, port=PORT, log_level="warning")
